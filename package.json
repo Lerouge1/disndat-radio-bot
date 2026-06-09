@@ -1,0 +1,17 @@
+{
+  "name": "radio-discord-bot",
+  "version": "1.0.0",
+  "description": "Discord bot for internet radio station with AzuraCast integration",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy": "node src/deploy-commands.js",
+    "setup-server": "node setup-server.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.3",
+    "node-fetch": "^3.3.2",
+    "dotenv": "^16.4.5"
+  }
+}
